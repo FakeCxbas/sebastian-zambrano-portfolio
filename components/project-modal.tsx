@@ -1353,7 +1353,7 @@ export const PROJECTS_DETAILS_EN: Record<string, Partial<ProjectDetail>> = {
     badge: 'Custom Corporate Utility',
     role: 'Python Automation Developer',
     clientOrContext: 'Actuariosa (Actuarial Consultancy)',
-    period: '2024',
+    period: '2025',
     problem:
       'A legacy contact dataset of over 136,000 corporate records contained syntax errors, duplicates, outdated domains, and invalid email formatting, crippling B2B outreach efforts.',
     solution:
@@ -1476,7 +1476,7 @@ export const PROJECTS_DETAILS_EN: Record<string, Partial<ProjectDetail>> = {
     badge: 'Client Demonstration Proposal',
     role: 'Frontend Developer & UI Designer',
     clientOrContext: 'Actuariosa Consultora Actuarial',
-    period: '2024',
+    period: '2025',
     problem:
       'Actuarial services (pension reserves, occupational risks, labor liabilities) are complex and difficult for corporate HR and finance executives to evaluate quickly.',
     solution:
