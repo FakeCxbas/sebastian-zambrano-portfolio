@@ -267,9 +267,8 @@ export const translations: Record<Locale, Translations> = {
       filterEdu: 'Educación & Honores',
       items: [
         {
-          date: '2024 — ACTUALIDAD',
-          badge: 'Actual · Co-fundador',
-          badgeType: 'active',
+          date: 'DESDE 2024',
+          badge: 'Independiente · Por proyectos',
           title: 'ESORIA Sistemas · Co-fundador & Responsable Técnico',
           logo: '/branding/esoria-isotipo.png',
           tags: [
@@ -520,9 +519,8 @@ export const translations: Record<Locale, Translations> = {
       filterEdu: 'Education & Honors',
       items: [
         {
-          date: '2024 — PRESENT',
-          badge: 'Current · Co-Founder',
-          badgeType: 'active',
+          date: 'SINCE 2024',
+          badge: 'Independent · Project-based',
           title: 'ESORIA Sistemas · Co-Founder & Technical Lead',
           logo: '/branding/esoria-isotipo.png',
           tags: [
