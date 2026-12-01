@@ -169,7 +169,7 @@ function CvContent() {
                 </span>
               </div>
               <span className="cv-job-dates">
-                {isEn ? 'January 2024 — Present' : 'Enero 2024 — Actualidad'}
+                {isEn ? 'Since Jan 2024 (Project-based)' : 'Desde enero 2024 (Por proyectos)'}
               </span>
             </div>
             <ul className="cv-bullets">
