@@ -255,7 +255,7 @@ export const translations: Record<Locale, Translations> = {
       metric4Title: 'Acompañamiento',
       metric4Desc: 'Requerimientos, desarrollo y capacitación',
       para1: 'Mi experiencia no empezó solamente frente al código. He trabajado en atención al cliente, ventas, inventarios y asistencia administrativa. Conocer la operativa real de un negocio me permite construir software intuitivo que los usuarios adoptan de inmediato.',
-      para2: 'Estudio Ingeniería en Ciencias de la Computación en la Universidad Espíritu Santo (UEES) y cofundé ESORIA Sistemas, firma donde brindamos soporte técnico a empresas, instalación y mantenimiento de seguridad electrónica (cámaras CCTV), seguridad informática y desarrollo de software a medida. También colaboro con Actuariosa en herramientas internas de automatización, saneamiento de datos y apoyo analítico.',
+      para2: 'Estudio Ingeniería en Ciencias de la Computación en la Universidad Espíritu Santo (UEES) y cofundé ESORIA Sistemas, firma donde brindamos soporte técnico a empresas, instalación y mantenimiento de seguridad electrónica (cámaras CCTV), seguridad informática y desarrollo de software a medida. También colaboré con Actuariosa en herramientas internas de automatización, saneamiento de datos y apoyo analítico.',
       para3: 'Busco aportar en roles de Desarrollador de Software Junior (React, TypeScript, Python), soporte de aplicaciones o automatización de datos, en modalidad 100% remota o híbrida.',
     },
     experience: {
@@ -281,9 +281,8 @@ export const translations: Record<Locale, Translations> = {
           description: 'Liderazgo técnico e implementación de soluciones para negocios: soporte técnico integral a estaciones de trabajo y hardware, instalación y calibración de sistemas de videovigilancia CCTV (cámaras IP/HD, DVR/NVR y visualización remota en vivo), seguridad informática (políticas de respaldos periódicos, firewalls y protección de datos) y desarrollo de software comercial a medida (ContaNova, facturación SRI, inventarios y POS).',
         },
         {
-          date: 'MAR. 2025 — ACTUALIDAD',
-          badge: 'Actual · Consultoría',
-          badgeType: 'active',
+          date: 'MAR. 2025 — SEP. 2026',
+          badge: 'Consultoría',
           title: 'Actuariosa',
           logo: '/branding/actuariosa-logo.png',
           description: 'Desarrollo de herramientas internas de automatización en Python, saneamiento de bases de datos masivas (más de 136.000 registros procesados y 42.648 empresas validadas) y apoyo analítico actuarial.',
@@ -509,7 +508,7 @@ export const translations: Record<Locale, Translations> = {
       metric4Title: 'End-to-End Ownership',
       metric4Desc: 'Requirements, engineering & user onboarding',
       para1: 'My engineering perspective was forged in real operations. I have worked in customer service, sales counter, inventory auditing, and administrative management. Experiencing operational bottlenecks firsthand is why I build software that teams actually love using.',
-      para2: 'I study Computer Science Engineering at Universidad Espíritu Santo (UEES) and co-founded ESORIA Sistemas, delivering business IT technical support, electronic security systems (CCTV), corporate cybersecurity, and custom software engineering. I also collaborate with Actuariosa developing internal automation engines, large-scale data sanitation pipelines, and analytical tooling.',
+      para2: 'I study Computer Science Engineering at Universidad Espíritu Santo (UEES) and co-founded ESORIA Sistemas, delivering business IT technical support, electronic security systems (CCTV), corporate cybersecurity, and custom software engineering. I also collaborated with Actuariosa developing internal automation engines, large-scale data sanitation pipelines, and analytical tooling.',
       para3: 'I am actively seeking junior software developer roles (React, TypeScript, Python), application support, or data automation tooling in remote or hybrid teams.',
     },
     experience: {
@@ -535,9 +534,8 @@ export const translations: Record<Locale, Translations> = {
           description: 'Technical leadership and on-site implementation for companies: end-to-end hardware and IT support, electronic security system deployments (CCTV IP/HD cameras, DVR/NVR, structured cabling, and remote mobile monitoring), corporate cybersecurity (scheduled encrypted backups, firewalls, and network protection), and custom software engineering (ContaNova, SRI electronic invoicing, POS, and inventory platforms).',
         },
         {
-          date: 'MAR. 2025 — PRESENT',
-          badge: 'Current · Consulting',
-          badgeType: 'active',
+          date: 'MAR. 2025 — SEP. 2026',
+          badge: 'Consulting',
           title: 'Actuariosa',
           logo: '/branding/actuariosa-logo.png',
           description: 'Engineered internal Python automation suites, conducted data sanitation on over 136,000 corporate records (42,648 unique validated businesses), and assisted in actuarial analytical modeling.',
