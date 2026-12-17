@@ -333,6 +333,26 @@ function CvContent() {
               <div>
                 <strong>
                   {isEn
+                    ? 'DevFest Guayaquil 2026 (Google Developer Groups · ESPOL) — Volunteer Staff'
+                    : 'DevFest Guayaquil 2026 (Google Developer Groups · ESPOL) — Staff Voluntario'}
+                </strong>
+                <div>
+                  {isEn
+                    ? 'Certificate of recognition awarded at ESPOL for contributing as volunteer staff at DevFest Guayaquil 2026, supporting technical community operations and collaborative learning alongside Google Developer Groups.'
+                    : 'Certificado de reconocimiento otorgado en ESPOL por la labor como staff voluntario en DevFest Guayaquil 2026, impulsando la comunidad tecnológica, la innovación y el aprendizaje colaborativo junto a Google Developer Groups.'}
+                </div>
+              </div>
+              <span className="cv-job-dates">
+                {isEn ? 'December 2026' : 'Diciembre 2026'}
+              </span>
+            </div>
+          </div>
+
+          <div className="cv-edu-item">
+            <div className="cv-job-header">
+              <div>
+                <strong>
+                  {isEn
                     ? 'NASA Space Apps Challenge 2026 — Galactic Problem Solver'
                     : 'NASA Space Apps Challenge 2026 — Galactic Problem Solver'}
                 </strong>
