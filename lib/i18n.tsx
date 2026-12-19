@@ -327,8 +327,8 @@ export const translations: Record<Locale, Translations> = {
           description: 'Acreditaciones oficiales, participación en desafíos globales de ingeniería y asistencia a conferencias tech.',
           educationSubitems: [
             {
-              title: 'Staff Voluntario · DevFest Guayaquil 2026 (Google Developer Groups)',
-              desc: 'Certificado de reconocimiento otorgado en ESPOL por la labor como staff voluntario en DevFest Guayaquil 2026, impulsando la comunidad tecnológica, la innovación y el aprendizaje colaborativo junto a Google Developer Groups (Diciembre 2026).',
+              title: 'Participación · DevFest Guayaquil 2026 (Google Developer Groups)',
+              desc: 'Certificado de participación otorgado en ESPOL en DevFest Guayaquil 2026, formando parte de la comunidad tecnológica, la innovación y el aprendizaje colaborativo junto a Google Developer Groups (Diciembre 2026).',
               logo: '/branding/gdg-devfest.svg',
               credentialUrl: '/certificates/devfest-guayaquil-2026.pdf',
               credentialLabel: 'Ver certificado oficial (PDF) ↗',
@@ -586,8 +586,8 @@ export const translations: Record<Locale, Translations> = {
           description: 'Official technical accreditations, global engineering challenges, and tech conference workshops.',
           educationSubitems: [
             {
-              title: 'Volunteer Staff · DevFest Guayaquil 2026 (Google Developer Groups)',
-              desc: 'Certificate of recognition awarded at ESPOL for volunteering as staff at DevFest Guayaquil 2026, supporting the local tech community, innovation, and collaborative learning with Google Developer Groups (December 2026).',
+              title: 'Participant · DevFest Guayaquil 2026 (Google Developer Groups)',
+              desc: 'Certificate of participation awarded at ESPOL for DevFest Guayaquil 2026, engaging with the local tech community, innovation, and collaborative learning alongside Google Developer Groups (December 2026).',
               logo: '/branding/gdg-devfest.svg',
               credentialUrl: '/certificates/devfest-guayaquil-2026.pdf',
               credentialLabel: 'View official certificate (PDF) ↗',
